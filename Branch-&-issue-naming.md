@@ -5,8 +5,19 @@
 
 Is the latest, fully functioning version of the code.
 ### 1.1.2 Develop
-## 1.2 Temporary/ secondary branches
+
+Is the branch where features are sorted for development/ release.
+## 1.2 Supporting/ secondary branches
 ### 1.2.1 Feature
+Features in development are assigned a team of developers and a branch. Proper naming of branches results in easy orientation throughout the project and tracking of progress.
+
+Important information about features is:
+**1) Group**
+**2) Feature **
+
+As such, and example name of a branch may be:
+> group1-searchbar
+
 ### 1.2.2 Release
 ### 1.2.3 Hotfix
 
