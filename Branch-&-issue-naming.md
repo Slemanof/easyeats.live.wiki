@@ -3,7 +3,7 @@
 ## 1.1 Permanent/ core branches
 ### 1.1.1 Master
 
-Is the latest, fully functioning version of the code.
+Is the latest, fully functioning version of the code deployed for use.
 ### 1.1.2 Develop
 
 Is the branch where features are sorted for development/ release.
