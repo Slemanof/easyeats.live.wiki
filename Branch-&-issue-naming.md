@@ -13,6 +13,7 @@ Features in development are assigned a team of developers and a branch. Proper n
 
 Important information about features is:
 **1) Group**
+
 **2) Feature **
 
 As such, and example name of a branch may be:
