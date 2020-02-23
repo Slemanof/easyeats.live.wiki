@@ -1,4 +1,5 @@
 # 1 Branches
+![](https://i.stack.imgur.com/vPiEW.png)
 ## 1.1 Permanent/ core branches
 ### 1.1.1 Master
 
