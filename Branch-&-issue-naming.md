@@ -25,6 +25,8 @@ or
 
 
 ### 1.2.2 Release
+Is a branch with lined up features which are, to the best of our knowledge, ready for deployment and merge with the master branch.
 ### 1.2.3 Hotfix
+Is a branch meant for immediate addressing of bugs/ issues that were not identified prior to deployment. 
 
 # 2 Issues
