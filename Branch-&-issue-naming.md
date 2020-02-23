@@ -3,7 +3,7 @@
 ## 1.1 Permanent/ core branches
 ### 1.1.1 Master
 
-Is the latest, production ready version of code
+Is the latest, fully functioning version of the code.
 ### 1.1.2 Develop
 ## 1.2 Temporary/ secondary branches
 ### 1.2.1 Feature
