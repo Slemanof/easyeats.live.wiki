@@ -16,8 +16,13 @@ Important information about features is:
 1. Group
 2. Feature
 
-As such, and example name of a branch may be:
+As such, an example name of a feature branch currently being worked on may be:
 > group1-searchbar
+
+or
+
+> group2-loginwindow
+
 
 ### 1.2.2 Release
 ### 1.2.3 Hotfix
