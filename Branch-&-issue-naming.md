@@ -1,9 +1,12 @@
 # 1 Branches
 ## 1.1 Permanent/ core branches
 ### 1.1.1 Master
+
+Is the latest, production ready version of code
 ### 1.1.2 Develop
 ## 1.2 Temporary/ secondary branches
 ### 1.2.1 Feature
-### 1.2.2 Hotfix
+### 1.2.2 Release
+### 1.2.3 Hotfix
 
 # 2 Issues
