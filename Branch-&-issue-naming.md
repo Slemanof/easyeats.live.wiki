@@ -12,9 +12,9 @@ Is the branch where features are sorted for development/ release.
 Features in development are assigned a team of developers and a branch. Proper naming of branches results in easy orientation throughout the project and tracking of progress.
 
 Important information about features is:
-**1) Group**
 
-**2) Feature **
+1. Group
+2. Feature
 
 As such, and example name of a branch may be:
 > group1-searchbar
