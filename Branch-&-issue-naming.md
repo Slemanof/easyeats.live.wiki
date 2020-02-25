@@ -52,4 +52,6 @@ Below are some general pointers for how issues should be labeled:
 ### 2.2.3 Assignees
 Assignees are people who are in one way or another connected to the problem. They may be people who are familiar with the specific area in which the problem lies, or also people who have encountered the same issue and would benefit from a solution for it.
 
+Assignees are selected either during the drafting of the issue itself, or from the panel on the right side of the page once the issue is already open.
+
 
