@@ -36,5 +36,7 @@ Issues are a tool meant for the co-operative solving of problems that spring up 
 Generally, before opening a new issue, it is recommended to search for solutions to the problem you are having. There may already have been an issue which addressed it, or there may be a coherent solution available elsewhere online. 
 
 If your problem has not been discussed yet, and you cannot find a solution online, an issue should be opened. Below are some general pointers for how issues should be formatted:
-* A title and description describe what the issue is all about.
+* A title and description which coherently describe the issue.
 * Color-coded labels that categorize the problem 
+
+Note: It is advised to keep questions & answers as concise and to the point as possible. A long paragraph of unorganized thoughts may be more confusing and counter-productive than no paragraph at all.
