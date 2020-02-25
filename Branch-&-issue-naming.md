@@ -30,3 +30,11 @@ Are branches with lined up features which are, to the best of our knowledge, rea
 Are branches meant for immediate addressing of bugs/ issues that were not identified prior to deployment. 
 
 # 2 Issues
+## 2.1 What issues are meant for
+Issues are a tool meant for the co-operative solving of problems that spring up in the development process. They can be described as mini forums, in which a user makes a post inquiring about a certain problem they are having, hoping to receive some assistance/ feedback from his/ her peers.
+## 2.2 How issues should be used
+Generally, before opening a new issue, it is recommended to search for solutions to the problem you are having. There may already have been an issue which addressed it, or there may be a coherent solution available elsewhere online. 
+
+If your problem has not been discussed yet, and you cannot find a solution online, an issue should be opened. Below are some general pointers for how issues should be formatted:
+* A title and description describe what the issue is all about.
+* Color-coded labels that categorize the problem 
