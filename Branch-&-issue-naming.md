@@ -48,7 +48,7 @@ Labels are an intuitive tool allowing submitters of issues to categorize their p
 
 Below are some general pointers for how issues should be labeled:
 * When possible, use already existing labels, crated either by GitHub or your peers
-* When needed, create new labels which are universally useful. (e.g, should a large part of the project be based on the PHP language, but you are experiencing problems with javascript, you should make sure to make the distinction by creating a new "js" label). Please avoid reusing the same colours as much as possible, in order to avoid confusion.
+* When needed, create new labels which are universally useful. (e.g, should a large part of the project be based on the PHP language, but you are experiencing problems with javascript, you should make sure to make the distinction by creating a new "js" label). Please avoid reusing the same colours for different labels as much as possible, in order to avoid confusion.
 ### 2.2.3 Assignees
 Assignees are people who are in one way or another connected to the problem. They may be people who are familiar with the specific area in which the problem lies, or also people who have encountered the same issue and would benefit from a solution for it.
 
